@@ -16,7 +16,7 @@ croniter==2.0.1
 # enforces redis-py>=6.1.0 at runtime — an unpinned kombu + old redis pin
 # broke CI with kombu.exceptions.VersionMismatch (Nov 2026).
 kombu==5.7.0
-redis==8.1.0
+redis==8.2.0
 slowapi==0.1.9
 python-multipart==0.0.32
 # Pinned explicitly: fastapi>=0.133 leaves starlette unbounded, so pip would
