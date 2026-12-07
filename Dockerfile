@@ -1,4 +1,4 @@
-FROM python:3.11.13-slim AS builder
+FROM python:3.15.2-slim AS builder
 
 WORKDIR /build
 
@@ -13,7 +13,7 @@ COPY backend/requirements.txt .
 RUN pip install --no-cache-dir --prefix=/usr/local -r requirements.txt
 
 
-FROM python:3.11.13-slim AS production
+FROM python:3.15.2-slim AS production
 
 WORKDIR /app
 
